@@ -1,5 +1,7 @@
 Welcome to the Alwayswithyou wiki!
+
 Project Summary
+
 “Always with You” is a mobile application that is going to be developed for women’s safety and help. As we all know that in current scenario there are lots of incidences of women harassment takes place in various parts of country. The idea behind this application is to provide the safety and help for such women who are in trouble. This application provides the facility of sending alert message along with current location to registered contact number in case of any trouble. So that relatives and friends can easily come to that their family member is in trouble. Users of this application can easily locate the nearby police stations, hospitals, NGOs, Fire Stations around them in case of emergency. Users of this application can also call to nearby police stations, hospitals, NGOs, Fire Stations around them in case of emergency. This application provides the unique functionality of reporting crime to police station. If someone see the crime happening nearby them they can immediately take a photo or video and send it to police station along with location to report crime. Thus “Always with You” is a mobile application which provides efficient and cost effective solution to the women for safety and help.
 
 Purpose: Goals & Objectives
